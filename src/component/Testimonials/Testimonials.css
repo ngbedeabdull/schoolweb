@@ -1,0 +1,122 @@
+.testimonials {
+    margin: 80px auto;
+    padding: 0 80px;
+    position: relative;
+}
+
+.next-btn, .back-btn {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    background-color: #212EA0;
+    padding: 12px; 
+    box-sizing: border-box; 
+}
+
+.back-btn {
+    right: auto;
+    left: 0;
+}
+
+.slider {
+    overflow: hidden;
+}
+
+.slider ul {
+    display: flex;
+    width: 200%;
+    overflow-x: hidden;
+    transition: 0.5s;
+}
+
+.slider ul li {
+    list-style: none;
+    width: 50%;
+    padding: 20px;
+}
+
+.slide {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+    padding: 40px;
+    border-radius: 10px;
+    color: #676767;
+    line-height: 1.4;
+}
+
+.slide img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-right: 10px;
+    border: 4px solid #212EA0;
+     object-fit: cover;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+.user-info h3 {
+    color: #212EA0;
+}
+
+@media (max-width: 800px) {
+    .testimonials {
+        /* Reduced to 30px so slides have more horizontal breathing room */
+        padding: 0 30px; 
+        margin: 40px auto;
+    }
+
+    .next-btn, .back-btn {
+        width: 30px;
+        height: 30px;
+        padding: 6px;
+    }
+
+   
+    .slider ul li {
+        width: 50%;
+        padding: 5px; 
+    }
+
+    .slide {
+        padding: 12px; 
+        border-radius: 6px;
+    }
+
+    .slide img {
+        width: 35px;
+        height: 35px;
+        border: #212EA0 2px solid;
+        margin-right: 6px;
+    }
+
+    .user-info {
+        font-size: 12px; 
+        margin-bottom: 8px;
+    }
+}
+
+@media (max-width: 600px) {
+    .user-info {
+        display: block;
+        margin-bottom: 10px;
+        font-size: 12px;
+    }
+
+    .user-info h3 {
+        font-size: 16px;
+    }
+
+    .slider p {
+        font-size: 12px;
+    }
+}

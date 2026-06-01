@@ -1,0 +1,80 @@
+.programms { 
+  margin: 80px auto; 
+  width: 90%; 
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+}
+
+/* FIX 1: We added '>' so only the big graduation background photos turn 300px tall */
+.programm > img { 
+  width: 100%; 
+  border-radius: 10px; 
+  display: block; 
+  height: 300px; 
+  object-fit: cover; 
+  object-position: top; 
+}
+
+.programm { 
+  flex-basis: 31%; 
+  position: relative; 
+}
+
+.caption { 
+  border-radius: 10px; 
+  position: absolute; 
+  top: 0; 
+  left: 0; 
+  bottom: 0; 
+  right: 0; 
+  background: rgba(0, 15, 152, 0.3); 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  flex-direction: column; 
+  color: #fff; 
+  cursor: pointer; 
+  opacity: 0;
+  padding-top: 70%;
+  transition: 0.4s ease;
+}
+
+/* FIX 2: This forces your white icon to stay small (60px by 60px) and perfectly round */
+.caption img { 
+  width: 60px !important; 
+  height: 60px !important; 
+  object-fit: contain !important;
+  margin-bottom: 10px; 
+}
+
+.programm:hover .caption { 
+  opacity: 1; 
+  padding-top: 0;
+}
+
+
+/* MEDIA QUERIES */
+@media (max-width: 650px) {
+  
+  .programms { 
+    flex-direction: column;  
+    width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  
+  .programm { 
+    flex-basis: 100%; 
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  
+  .programm img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+  }
+}
